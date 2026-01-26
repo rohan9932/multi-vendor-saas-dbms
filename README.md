@@ -2,7 +2,7 @@
 
 ## 📖 Project Overview
 
-This project is based on **Module 9 Assignment** and focuses on designing and implementing the **database layer** for a **Multi-Vendor E-Commerce SaaS Application**.
+This project is based on **DBMS** and focuses on designing and implementing the **database layer** for a **Multi-Vendor E-Commerce SaaS Application**. This project is for practicing the basic dbms and sql concepts.
 
 The system allows multiple vendors to register, subscribe to plans, list products, and sell them to customers. Customers can place orders that may include products from multiple vendors, make payments, and track order status.
 
